@@ -54,6 +54,10 @@ const User = () => {
                     <div className='col'><input type="text" name="" id="" onChange={(e) => setContact(e.target.value)} /></div>
                 </div>
                 <div className='row'>
+                    <div className='col'>New</div>
+                    <div className='col'><input type="text" name="" id=""  /></div>
+                </div>
+                <div className='row'>
                     <div className='col'>Password</div>
                     <div className='col'><input type="text" name="" id="" onChange={(e) => setPassword(e.target.value)} /></div>
                 </div>
